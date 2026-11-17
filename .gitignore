@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+data/transactions_history.jsonl
+data/injected_scenarios_*.json
+*.tar
+*.tar.gz
+
+.Trash-*/
